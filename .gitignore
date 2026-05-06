@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Logs
+logs/*.log
+logs/*.txt
+!logs/.gitkeep
+
+# Project specific
+credentials.json
+.env
+
+# Data
+# We keep leads_database.xlsx for assignment submission
+# leads_database.xlsx
